@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="Matriz_Competência_Profissional-Banner.png" alt="Matriz de Competências e Desenvolvimento Profissional Banner" width="100%">
+  <img src="1795845244768.gif" alt="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" title="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" width="100%">
 </p>
 
 <p align="center">
