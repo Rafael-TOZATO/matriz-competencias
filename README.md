@@ -3,39 +3,39 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-AI%20Engineer-success?style=for-the-badge&logo=git" alt="Status">
-  <img src="https://img.shields.io/badge/Qualidade-ISO%209001-blue?style=for-the-badge&logo=checkmarx&logoColor=white" alt="ISO 9001">
-  <img src="https://img.shields.io/badge/Governança-Indústria%204.0-orange?style=for-the-badge&logo=databricks&logoColor=white" alt="Indústria 4.0">
-  <img src="https://img.shields.io/badge/Python-%20AI-yellow?style=for-the-badge&logo=python&logoColor=white" alt="Python & IA">
-  <img src="https://img.shields.io/badge/Lean%20Six%20Sigma-Green%20Belt-purple?style=for-the-badge&logo=ercot&logoColor=white" alt="Lean Six Sigma">
+  <img src="https://img.shields.io/badge/Python-An%C3%A1lise%20%26%20IA-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+</p>
+
+<p align="center">
+  <a href="Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf">
+    <img src="https://img.shields.io/badge/Dashboard%20%26%20Certifica%C3%A7%C3%B5es-Abrir%20PDF-E5D3B3?style=for-the-badge&labelColor=F5EFE6&logo=adobeacrobatreader&logoColor=1F2937" alt="Dashboard e Certificações em PDF">
+  </a>
 </p>
 
 # Matriz de Competências e Desenvolvimento Profissional – 2026
 
-> **AI Engineer | Especialista em Governança 4.0 e Qualidade | Engenheiro Químico**  
-> [Mauá, SP](mailto:ornelas.tozato@gmail.com) | [LinkedIn](https://www.linkedin.com/in/rafaeltozato81) | [GitHub](https://github.com/Rafael-TOZATO) | [Portfólio PWA](https://tozato-dev-hub.vercel.app) | [Medium](https://medium.com/@ornelas.tozato)
-
-![Branch Protection](https://img.shields.io/badge/branch%20protection-active-success)
-
 Repositório técnico dedicado ao mapeamento estratégico de competências, direcionamento de carreira e consolidação das diretrizes de atuação em Garantia da Qualidade, Governança 4.0 e Transição para Inteligência Artificial.
 
-## Visão Geral
+## 📌 Visão Geral
 
 Este espaço centraliza a documentação estruturada do planejamento de desenvolvimento profissional, alinhando rigor técnico, engenharia e análise de dados.
 
-* **Documento Principal:** [Visualizar Matriz Atualizada em PDF](./Matriz-de-Desenvolvimento-Profissional-2026.pdf)
+* **Documento Principal:** [Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf](./Dashboard_Portfolio_Certificacoes_Engenharia_4_0_Rafael_Ornelas_Tozato_2026.pdf)
 
-## Pilares de Atuação
+## 🎯 Pilares de Atuação
 
 * **Garantia da Qualidade:** Otimização de processos fabris e conformidade técnica.
 * **Governança 4.0:** Gestão preditiva e integração de metodologias ágeis.
 * **Data Analytics & IA:** Aplicação de ferramentas avançadas para tomada de decisão e automação de fluxos.
 
-## Autor
+---
 
-**Rafael Ornelas Tozato**
-
-Engenharia Química | Garantia da Qualidade | Governança 4.0
+<p align="center">
+  <b>Rafael Ornelas Tozato</b><br>
+  Engenharia Química | Garantia da Qualidade | Governança 4.0
+</p>
 
 ## 📬 CONTATOS E PERFIS
 
@@ -61,3 +61,4 @@ Engenharia Química | Garantia da Qualidade | Governança 4.0
 
 📬 **CONTACT**
 * **E-mail:**<br>ornelas.tozato@gmail.com
+  
