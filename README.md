@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="1795845244768.gif" alt="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" title="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" width="100%">
+  <img src="1796275704886.gif" alt="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" title="Matriz de Competências e Desenvolvimento Profissional — Rafael Ornelas Tozato" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-An%C3%A1lise%20%26%20IA-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=for-the-badge&logo=github&logoColor=white" alt="Git e GitHub">
-  <img src="https://img.shields.io/badge/Branch%20Protection-Ativo-16A34A?style=for-the-badge&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
+  <img src="https://img.shields.io/badge/Python-IA%20%26%20Dados-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Git%20%26%20GitHub-Versionamento-181717?style=flat-square&logo=github&logoColor=white" alt="Git e GitHub">
+  <img src="https://img.shields.io/badge/Governan%C3%A7a-Branch%20Protection-16A34A?style=flat-square&logo=githubactions&logoColor=white" alt="Branch Protection Ativo">
 </p>
 
 <p align="center">
